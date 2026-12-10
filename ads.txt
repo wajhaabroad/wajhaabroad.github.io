@@ -1,0 +1,3 @@
+# ads.txt — add the line Google AdSense gives you after your account is approved.
+# It looks like:  google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+# Do not publish a publisher ID you do not own; an empty ads.txt is valid.
